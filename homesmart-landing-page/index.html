@@ -10,27 +10,23 @@
   <body
     class="max-w-[2000px] mx-auto text-neutral-900 dark:text-neutral-200 bg-white dark:bg-neutral-800"
   >
-    <nav class="mx-auto p-4 bg-amber-400">
+    <nav
+      id="site-nav"
+      class="fixed top-0 w-full max-w-[2000px] z-50 mx-auto p-4 lg:p-0 bg-amber-400 transition-transform duration-300 ease-in-out"
+    >
       <div class="container mx-auto flex items-center justify-between">
         <!--prettier-ignore-->
-        <a
-          href=""
-          class="focus:outline-none 
+        <a href="" class="
+          focus:outline-none 
           focus-visible:ring-4 
           ring-neutral-900 
           rounded-sm 
           ring-offest-4 
           ring-offset-amber-400
-          lg:absolute lg:left-1/2 lg:-translate-x-1/2 lg:top-9
-          z-50"
-          aria-label="Go to homepage"
-        >
-          <img
-            src="assets/logo.svg"
-            width="200"
-            alt="Home Smart Logo"
-            class="w-48 md:w-64 lg:72"
-          />
+          lg:absolute lg:left-1/2 lg:-translate-x-1/2
+          z-50" aria-label="Go to homepage">
+
+          <img src="assets/logo.svg"width="200" alt="Home Smart Logo" class="w-48 md:w-64 lg:w-52"/>
         </a>
         <button
           id="menu"
@@ -55,30 +51,52 @@
         </button>
         <div
           role="menubar"
-          class="hidden flex-col gap-4 absolute right-0 left-0 top-16 bg-amber-400 shadow-xl text-center p-6 text-lg items-center lg:flex lg:flex-row lg:static lg:shadow-none lg:justify-between lg:w-full"
+          class="hidden z-40 flex-col gap-4 absolute right-0 left-0 top-16 bg-amber-400 shadow-xl text-center p-6 lg:p-4 text-lg items-center lg:flex lg:flex-row lg:static lg:shadow-none lg:justify-between lg:w-full"
         >
-          <!-- pritter-ignore -->
+          <!-- prettier-ignore -->
+          <a role="menuitem"
+            class="
+            py-1 
+            px-6
+            dark:text-neutral-900  [&:hover]:text-neutral-700 
+            focus:outline-none 
+            focus-visible:ring-4 
+            ring-neutral-900 ring-offset-4 ring-offset-amber-400 
+            transition-colors duration-500
+            font-semibold
+            rounded-sm
+            "
+            href="/">
+            <span class="nav-link relative">Home</span>
+          </a>
+
+          <!-- prettier-ignore -->
           <a
             role="menuitem"
-            class="py-1 px-6 dark:text-neutral-900 focus:outline-none focus-visible:ring-4 ring-neutral-900 rounded-sm ring-offest-4 ring-offset-amber-400 hover:text-neutral-600 transition-colors"
+            class="
+            py-1 
+            px-6 
+            dark:text-neutral-900 [&:hover]:text-neutral-700
+            focus:outline-none 
+            focus-visible:ring-4 
+            ring-neutral-900 
+            rounded-sm ring-offest-4 ring-offset-amber-400 
+            transition-colors lg:mr-auto
+            active:font-semibold"
+            href="/">
+            <span class="nav-link relative">Contact</span>
+          </a>
+          <a
+            role="menuitem"
+            id="nav-link"
+            class="py-1 px-6 dark:text-neutral-900 [&:hover]:text-neutral-700 focus:outline-none focus-visible:ring-4 ring-neutral-900 rounded-sm ring-offest-4 ring-offset-amber-400 transition-colors"
             href="/"
-            >Home</a
           >
+            <span class="nav-link relative">Login</span>
+          </a>
           <a
             role="menuitem"
-            class="py-1 px-6 dark:text-neutral-900 focus:outline-none focus-visible:ring-4 ring-neutral-900 rounded-sm ring-offest-4 ring-offset-amber-400 hover:text-neutral-600 transition-colors lg:mr-auto"
-            href="/"
-            >Contact</a
-          >
-          <a
-            role="menuitem"
-            class="py-1 px-6 dark:text-neutral-900 focus:outline-none focus-visible:ring-4 ring-neutral-900 rounded-sm ring-offest-4 ring-offset-amber-400 hover:text-neutral-600 transition-colors"
-            href="/"
-            >Login</a
-          >
-          <a
-            role="menuitem"
-            class="py-2 px-6 bg-teal-900 text-white shadow-xl hover:shadow-none transition-shadow focus:outline-none focus-visible:ring-4 ring-neutral-900 rounded-md ring-offest-4 ring-offset-amber-400"
+            class="py-2 px-6 bg-teal-900 text-white shadow-xl [&:hover]:shadow-none transition-shadow focus:outline-none focus-visible:ring-4 ring-neutral-900 rounded-md ring-offest-4 ring-offset-amber-400"
             href="/"
             >Sign Up</a
           >
@@ -90,10 +108,391 @@
         class="absolute inset-0 bottom-8 md:bottom-24 xl:bottom-32 -z-10 bg-linear-to-b from-amber-400 to-amber-700"
       ></div>
       <div class="container mx-auto grid grid-rows-1 place-items-end px-2">
-        <img src="./assets/couch.png" alt="Couch" />
-        <img src="./assets/app.svg" alt="App" />
+        <img
+          src="./assets/couch.png"
+          class="row-start-1 row-end-2 col-start-1 col-end-2 mx-auto"
+          alt="Couch"
+        />
+        <img
+          src="./assets/app.svg"
+          class="row-start-1 row-end-2 col-start-1 col-end-2 mx-auto w-32 sm:w-40 md:w-64 lg:72"
+          alt="App"
+        />
       </div>
     </header>
+    <main
+      class="grid gap-12 sm-gap-16 md:gap-24 lg:gap-32 px-8 overflow-hidden"
+    >
+      <a
+        href=""
+        class="py-2 px-6 bg-teal-900 text-white mx-auto my-12 flex gap-2 shadow-xl hover:shadow-none transition-shadow focus:outline-none focus-visible:ring-4 ring-neutral-900 rounded-md ring-offest-4 ring-offset-transparent dark:ring-offset-neutral-800 dark:ring-amber-400"
+      >
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          fill="none"
+          viewBox="0 0 24 24"
+          stroke-width="1.5"
+          stroke="currentColor"
+          class="size-6"
+        >
+          <path
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            d="M3 16.5v2.25A2.25 2.25 0 0 0 5.25 21h13.5A2.25 2.25 0 0 0 21 18.75V16.5M16.5 12 12 16.5m0 0L7.5 12m4.5 4.5V3"
+          />
+        </svg>
+
+        <span>Download the app</span>
+      </a>
+      <section aria-label="Qualities" class="relative">
+        <img
+          src="./assets/dots.svg"
+          alt="dots"
+          class="hidden lg:block absolute top-1/2 -translate-y-1/2 -left-24 xl:-left-7"
+        />
+        <img
+          src="./assets/dots.svg"
+          alt="dots"
+          class="hidden lg:block absolute top-1/2 -translate-y-1/2 -right-24 xl:-right-7"
+        />
+        <h2 id="qualities" class="sr-only">Our Qualities</h2>
+        <div
+          class="container mx-auto max-w-5xl flex gap-12 flex-wrap items-start justify-center md:justify-between"
+        >
+          <div class="grid gap-4 justify-items-center text-center md:flex-1">
+            <div class="rounded-full border-8 border-amber-400 p-4">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke-width="1.5"
+                stroke="currentColor"
+                class="h-14 w-14"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  d="M16.5 10.5V6.75a4.5 4.5 0 1 0-9 0v3.75m-.75 11.25h10.5a2.25 2.25 0 0 0 2.25-2.25v-6.75a2.25 2.25 0 0 0-2.25-2.25H6.75a2.25 2.25 0 0 0-2.25 2.25v6.75a2.25 2.25 0 0 0 2.25 2.25Z"
+                />
+              </svg>
+            </div>
+            <h3 class="text-3xl font-bold">Safe</h3>
+            <p>Our products are secure and private out-of-the-box</p>
+          </div>
+          <div class="grid gap-4 justify-items-center text-center md:flex-1">
+            <div class="rounded-full border-8 border-amber-400 p-4">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke-width="1.5"
+                stroke="currentColor"
+                class="w-14 h-14"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  d="M9.594 3.94c.09-.542.56-.94 1.11-.94h2.593c.55 0 1.02.398 1.11.94l.213 1.281c.063.374.313.686.645.87.074.04.147.083.22.127.325.196.72.257 1.075.124l1.217-.456a1.125 1.125 0 0 1 1.37.49l1.296 2.247a1.125 1.125 0 0 1-.26 1.431l-1.003.827c-.293.241-.438.613-.43.992a7.723 7.723 0 0 1 0 .255c-.008.378.137.75.43.991l1.004.827c.424.35.534.955.26 1.43l-1.298 2.247a1.125 1.125 0 0 1-1.369.491l-1.217-.456c-.355-.133-.75-.072-1.076.124a6.47 6.47 0 0 1-.22.128c-.331.183-.581.495-.644.869l-.213 1.281c-.09.543-.56.94-1.11.94h-2.594c-.55 0-1.019-.398-1.11-.94l-.213-1.281c-.062-.374-.312-.686-.644-.87a6.52 6.52 0 0 1-.22-.127c-.325-.196-.72-.257-1.076-.124l-1.217.456a1.125 1.125 0 0 1-1.369-.49l-1.297-2.247a1.125 1.125 0 0 1 .26-1.431l1.004-.827c.292-.24.437-.613.43-.991a6.932 6.932 0 0 1 0-.255c.007-.38-.138-.751-.43-.992l-1.004-.827a1.125 1.125 0 0 1-.26-1.43l1.297-2.247a1.125 1.125 0 0 1 1.37-.491l1.216.456c.356.133.751.072 1.076-.124.072-.044.146-.086.22-.128.332-.183.582-.495.644-.869l.214-1.28Z"
+                />
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  d="M15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"
+                />
+              </svg>
+            </div>
+            <h3 class="text-3xl font-bold">Efficient</h3>
+            <p>Feel good about your wallet and the environment</p>
+          </div>
+          <div class="grid gap-4 justify-items-center text-center md:flex-1">
+            <div class="rounded-full border-8 border-amber-400 p-4">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke-width="1.5"
+                stroke="currentColor"
+                class="w-14 h-14"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  d="M9 12.75 11.25 15 15 9.75M21 12c0 1.268-.63 2.39-1.593 3.068a3.745 3.745 0 0 1-1.043 3.296 3.745 3.745 0 0 1-3.296 1.043A3.745 3.745 0 0 1 12 21c-1.268 0-2.39-.63-3.068-1.593a3.746 3.746 0 0 1-3.296-1.043 3.745 3.745 0 0 1-1.043-3.296A3.745 3.745 0 0 1 3 12c0-1.268.63-2.39 1.593-3.068a3.745 3.745 0 0 1 1.043-3.296 3.746 3.746 0 0 1 3.296-1.043A3.746 3.746 0 0 1 12 3c1.268 0 2.39.63 3.068 1.593a3.746 3.746 0 0 1 3.296 1.043 3.746 3.746 0 0 1 1.043 3.296A3.745 3.745 0 0 1 21 12Z"
+                />
+              </svg>
+            </div>
+            <h3 class="text-3xl font-bold">Proven</h3>
+            <p>Leading the Smart Home world for years</p>
+          </div>
+        </div>
+      </section>
+      <section
+        aria-labelledby="partners"
+        class="text-center grid gap-8 place-items-center"
+      >
+        <div class="grid gap-4">
+          <h2 id="partners" class="text-4xl font-bold text-amber-400">
+            Our partners
+          </h2>
+          <p class="w-full max-w-lg">
+            We've partnered with hundreds of smart home brands to help you
+            create a smart home that fits your needs and doesn't lock you in.
+          </p>
+        </div>
+        <div
+          class="flex flex-wrap justify-center gap-8 mdgap-x-16 max-w-2xl mx-auto"
+        >
+          <div
+            class="p-4 bg-white dark:bg-neutral-600 shadow-md dark:shadow-xl rounded-md"
+          >
+            <img src="assets/partner1.svg" alt="Partner" />
+          </div>
+          <div
+            class="p-4 bg-white dark:bg-neutral-600 shadow-md dark:shadow-xl rounded-md"
+          >
+            <img src="assets/partner2.svg" alt="Partner" />
+          </div>
+          <div
+            class="p-4 bg-white dark:bg-neutral-600 shadow-md dark:shadow-xl rounded-md"
+          >
+            <img src="assets/partner3.svg" alt="Partner" />
+          </div>
+          <div
+            class="p-4 bg-white dark:bg-neutral-600 shadow-md dark:shadow-xl rounded-md"
+          >
+            <img src="assets/partner4.svg" alt="Partner" />
+          </div>
+          <div
+            class="p-4 bg-white dark:bg-neutral-600 shadow-md dark:shadow-xl rounded-md"
+          >
+            <img src="assets/partner5.svg" alt="Partner" />
+          </div>
+          <div
+            class="p-4 bg-white dark:bg-neutral-600 shadow-md dark:shadow-xl rounded-md"
+          >
+            <img src="assets/partner6.svg" alt="Partner" />
+          </div>
+          <div
+            class="p-4 bg-white dark:bg-neutral-600 shadow-md dark:shadow-xl rounded-md"
+          >
+            <img src="assets/partner7.svg" alt="Partner" />
+          </div>
+        </div>
+      </section>
+      <section aria-labelledby="Home" class="relative">
+        <div class="flex flex-wrap-reverse gap-8 justify-center">
+          <div
+            class="flex gap-6 flex-wrap flex-col items-start lg:justify-center"
+          >
+            <div class="flex flex-wrap flex-col items-start gap-2">
+              <h2 class="text-4xl font-bold">Relax, you're home!</h2>
+              <p class="max-w-md">
+                All our supported hardware includes traditional inputs so you
+                can integrate our products into your house in a way that's best
+                for everyone
+              </p>
+            </div>
+            <a
+              href=""
+              class="py-2 px-6 bg-teal-900 text-white flex gap-2 shadow-xl hover:shadow-none transition-shadow focus:outline-none focus-visible:ring-4 ring-neutral-900 rounded-md ring-offest-4 ring-offset-transparent dark:ring-offset-neutral-800 dark:ring-amber-400"
+            >
+              <span>Sign Up</span>
+            </a>
+          </div>
+          <img src="assets/table.png" alt="Table" />
+        </div>
+        <div
+          class="absolute -bottom-6 -right-32 aspect-square md:border-8 border-amber-400 rounded-full md:w-64 lg:w-96 xl:max-w-lg -z-10"
+        ></div>
+        <div
+          class="bg-teal-900 h-24 xl:h-48 -mx-8 mt-12 xl:mt-0 xl:absolute w-screen -bottom-8 -z-10"
+        ></div>
+      </section>
+    </main>
+    <section
+      aria-labelledby="contact"
+      class="container mx-auto px-8 overflow-hidden"
+    >
+      <div class="flex flex-wrap justify-center gap-12 md:gap-6 lg:gap-20">
+        <div class="md:flex-1 md:max-w-sm relative">
+          <img src="assets/lamp.png" alt="Lamp" class="mx-auto" />
+          <a
+            href=""
+            class="w-max py-2 px-6 bg-teal-900 text-white mx-auto mt-12 md:mb-12 flex gap-2 shadow-xl hover:shadow-none transition-shadow focus:outline-none focus-visible:ring-4 ring-neutral-900 rounded-md ring-offest-4 ring-offset-transparent dark:ring-offset-neutral-800 dark:ring-amber-400"
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke-width="1.5"
+              stroke="currentColor"
+              class="size-6"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                d="M3 16.5v2.25A2.25 2.25 0 0 0 5.25 21h13.5A2.25 2.25 0 0 0 21 18.75V16.5M16.5 12 12 16.5m0 0L7.5 12m4.5 4.5V3"
+              />
+            </svg>
+
+            <span>Download the app</span>
+          </a>
+          <img
+            src="assets/app.svg"
+            alt="app"
+            width="240"
+            class="hidden md:block drop-shadow-2xl mb-24 absolute left-1/2 -translate-x-1/2 max-w-[16rem] xl:max-w-xs"
+          />
+        </div>
+        <form
+          class="relative border-8 border-neutral-800 p-6 rounded-xl grid gap-8 md:flex-1 md:max-w-lg my-4 md:my-12 lg:my-16 bg-white dark:bg-neutral-800 w-full"
+        >
+          <h2 id="contact" class="text-3xl font-bold">Let's Connect</h2>
+          <div class="relative">
+            <input
+              type="text"
+              placeholder="Your Name"
+              id="name"
+              class="peer w-full border-4 border-amber-400 rounded-md focus:ring-4 dark:focus:ring-offset-2 focus:ring-amber-400 focus:outline-none dark:bg-amber-400 dark:text-netural-900 placeholder-transparent"
+            />
+            <label
+              for="name"
+              class="text-neutral-500 text-sm font-bold uppercase absolute -top-4 left-2 -translate-y-1/2 transition-all peer-placeholder-shown:left-4 peer-placeholder-shown:top-1/2 peer-placeholder-shown:text-netural-900 peer-focus:-top-4 peer-focus:left-2 peer-focus:text-netural-600 dark:peer-focus:text-netural-300"
+              >Your Name</label
+            >
+          </div>
+          <div class="relative">
+            <input
+              type="email"
+              placeholder="Your Name"
+              id="email"
+              class="peer w-full border-4 border-amber-400 rounded-md focus:ring-4 dark:focus:ring-offset-2 focus:ring-amber-400 focus:outline-none dark:bg-amber-400 dark:text-netural-900 placeholder-transparent"
+            />
+            <label
+              for="name"
+              class="text-neutral-500 text-sm font-bold uppercase absolute -top-4 left-2 -translate-y-1/2 transition-all peer-placeholder-shown:left-4 peer-placeholder-shown:top-1/2 peer-placeholder-shown:text-netural-900 peer-focus:-top-4 peer-focus:left-2 peer-focus:text-netural-600 dark:peer-focus:text-netural-300"
+              >Your Email</label
+            >
+          </div>
+          <div class="relative">
+            <textarea
+              name="content"
+              id="content"
+              cols="20"
+              rows="5"
+              class="form-textarea peer w-full border-4 border-amber-400 rounded-md focus:ring-4 dark:focus:ring-offset-2 focus:ring-amber-400 focus:outline-none dark:bg-amber-400 dark:text-netural-900 placeholder-transparent"
+              placeholder="How can we help?"
+            ></textarea>
+            <label
+              for="content"
+              class="text-neutral-500 text-sm font-bold uppercase absolute -top-3 left-2 -translate-y-1/2 transition-all peer-placeholder-shown:left-4 peer-placeholder-shown:top-6 peer-placeholder-shown:text-netural-900 peer-focus:-top-4 peer-focus:left-2 peer-focus:text-netural-600 dark:peer-focus:text-netural-300"
+              >How can we help?</label
+            >
+            <div class="mt-8">
+              <a
+                role="menuitem"
+                class="py-2 px-6 bg-neutral-900 text-white w-max shadow-xl hover:shadow-none transition-shadow focus:outline-none focus-visible:ring-4 ring-neutral-900 rounded-md ring-offset-4 ring-offset-white dark:ring-offset-amber-400"
+                href="/"
+              >
+                Send
+              </a>
+            </div>
+          </div>
+        </form>
+      </div>
+    </section>
+    <footer>
+      <section class="w-full bg-teal-800 h-32 flex justify-center items-center">
+        <form class="newsletter flex gap-2 justify-center items-center">
+          <label for="" class="font-semibold text-white">Newsletter</label>
+          <input
+            type="email"
+            placeholder="Your Email"
+            id="newsletter"
+            class="py-2 px-6 rounded-md focus:ring-2 focus:outline-1 outline-amber-50 dark:text-netural-900 bg-white/30 ring-amber-400"
+          />
+        </form>
+      </section>
+      <section
+        class="bg-amber-100/50 dark:bg-teal-900 flex flex-col justify-center items-center gap-5 p-8"
+      >
+        <picture>
+          <img src="assets/logo.svg" class="block dark:hidden" alt="Logo" />
+          <img
+            src="assets/logo-white.svg"
+            class="hidden dark:block"
+            alt="Logo"
+          />
+        </picture>
+        <div class="footer-nav flex gap-5 md:gap-7 lg:gap-9">
+          <a
+            class="font-semibold [&:hover]:text-neutral-500 focus:outline-none focus-visible:ring-4 ring-neutral-900 ring-offset-4 ring-offset-amber-400 transition-colors duration-500 rounded-sm"
+            href=""
+            >Home</a
+          >
+          <a
+            class="[&:hover]:text-neutral-500 focus:outline-none focus-visible:ring-4 ring-neutral-900 ring-offset-4 ring-offset-amber-400 transition-colors duration-500 active:font-semibold rounded-sm"
+            href=""
+            >Contact</a
+          >
+          <a
+            class="[&:hover]:text-neutral-500 focus:outline-none focus-visible:ring-4 ring-neutral-900 ring-offset-4 ring-offset-amber-400 transition-colors duration-500 active:font-semibold rounded-sm"
+            href=""
+            >Login</a
+          >
+          <a
+            class="underline underline-offset-2 [&:hover]:text-neutral-500 focus:outline-none focus-visible:ring-4 ring-neutral-900 ring-offset-4 ring-offset-amber-400 transition-colors duration-500 active:font-semibold"
+            href=""
+            >Sign Up</a
+          >
+        </div>
+        <div class="social-media flex justify-center items-center gap-3">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="1.5em"
+            height="1.5em"
+            viewBox="0 0 24 24"
+          >
+            <path d="M0 0h24v24H0z" fill="none" />
+            <path
+              fill="currentColor"
+              d="M13.68 10.62L20.24 3h-1.55L13 9.62L8.45 3H3.19l6.88 10.01L3.19 21h1.55l6.01-6.99l4.8 6.99h5.24l-7.13-10.38Zm-2.13 2.47l-.7-1l-5.54-7.93H7.7l4.47 6.4l.7 1l5.82 8.32H16.3z"
+            />
+          </svg>
+
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="1.5em"
+            height="1.5em"
+            viewBox="0 0 24 24"
+          >
+            <path d="M0 0h24v24H0z" fill="none" />
+            <path
+              fill="currentColor"
+              fill-rule="evenodd"
+              d="M10.488 3.788A5.25 5.25 0 0 1 14.2 2.25h2.7a.75.75 0 0 1 .75.75v3.6a.75.75 0 0 1-.75.75h-2.7a.15.15 0 0 0-.15.15v1.95h2.85a.75.75 0 0 1 .728.932l-.9 3.6a.75.75 0 0 1-.728.568h-1.95V21a.75.75 0 0 1-.75.75H9.7a.75.75 0 0 1-.75-.75v-6.45H7a.75.75 0 0 1-.75-.75v-3.6A.75.75 0 0 1 7 9.45h1.95V7.5a5.25 5.25 0 0 1 1.538-3.712M14.2 3.75a3.75 3.75 0 0 0-3.75 3.75v2.7a.75.75 0 0 1-.75.75H7.75v2.1H9.7a.75.75 0 0 1 .75.75v6.45h2.1V13.8a.75.75 0 0 1 .75-.75h2.114l.525-2.1H13.3a.75.75 0 0 1-.75-.75V7.5a1.65 1.65 0 0 1 1.65-1.65h1.95v-2.1z"
+              clip-rule="evenodd"
+            />
+          </svg>
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="1.5em"
+            height="1.5em"
+            viewBox="0 0 24 24"
+          >
+            <path
+              fill="currentColor"
+              fill-rule="evenodd"
+              d="M5 1.25a2.75 2.75 0 1 0 0 5.5a2.75 2.75 0 0 0 0-5.5M3.75 4a1.25 1.25 0 1 1 2.5 0a1.25 1.25 0 0 1-2.5 0m-1.5 4A.75.75 0 0 1 3 7.25h4a.75.75 0 0 1 .75.75v13a.75.75 0 0 1-.75.75H3a.75.75 0 0 1-.75-.75zm1.5.75v11.5h2.5V8.75zM9.25 8a.75.75 0 0 1 .75-.75h4a.75.75 0 0 1 .75.75v.434l.435-.187a7.8 7.8 0 0 1 2.358-.595C20.318 7.4 22.75 9.58 22.75 12.38V21a.75.75 0 0 1-.75.75h-4a.75.75 0 0 1-.75-.75v-7a1.25 1.25 0 0 0-2.5 0v7a.75.75 0 0 1-.75.75h-4a.75.75 0 0 1-.75-.75zm1.5.75v11.5h2.5V14a2.75 2.75 0 1 1 5.5 0v6.25h2.5v-7.87c0-1.904-1.661-3.408-3.57-3.234a6.3 6.3 0 0 0-1.904.48l-1.48.635a.75.75 0 0 1-1.046-.69V8.75z"
+              clip-rule="evenodd"
+            />
+          </svg>
+        </div>
+        <div>
+          <p class="font-light text-sm">Copyright 2026 - Folu</p>
+        </div>
+      </section>
+    </footer>
     <script type="module" src="/src/main.js"></script>
   </body>
 </html>
